@@ -44,12 +44,21 @@ public class ArrayApplicationMain {
 		//Input:  [0, 1, 0, 3, 12]
 		//Output: [1, 3, 12, 0, 0]
 		
-		int[] Input= {0, 1, 0, 3, 12};
+//		int[] Input= {0, 1, 0, 3, 12};
+//		ArrayLogics arrayLogic=new ArrayLogics();
+//		int[] answer=arrayLogic.moveZerotoEnd(Input);
+//		System.out.println("Moved zero to end : "+ Arrays.toString(answer)); // Arrays.toString(answer) is important for output 
+		
+		//Question 5 Find the Missing Number
+//		Input:  [9,6,4,2,3,5,7,0,1]
+//		Output: 8
+//		
+//		No sorting ,Space complexity: O(1)
+//		No extra array ,Time complexity: O(n)
+
+		int[] input5= {9,6,4,2,3,5,7,0,1};
 		ArrayLogics arrayLogic=new ArrayLogics();
-		int[] answer=arrayLogic.moveZerotoEnd(Input);
-		System.out.println("Reversed Array : "+ Arrays.toString(answer)); // Arrays.toString(answer) is important for output 
-		
-		
+		System.out.println("Missing number in array : "+ arrayLogic.findMissingNumber(input5));
 	}
 
 }

@@ -141,4 +141,26 @@ public class ArrayLogics {
 		
 	}
 	
+	
+	public int findMissingNumber(int[] input)
+	{
+//		Expected sum = n * (n + 1) / 2
+//		Actual sum   = sum of array elements
+//		Missing      = Expected - Actual
+		
+//		Input:  [9,6,4,2,3,5,7,0,1]
+//		Output: 8
+		int n=input.length;
+		int expectedsum=n * (n + 1) / 2;
+		
+		int actualsum=0;
+		for(int num:input)
+		{
+			actualsum+=num;
+		}
+		
+	
+		return expectedsum-actualsum;
+	}
+	
 }
