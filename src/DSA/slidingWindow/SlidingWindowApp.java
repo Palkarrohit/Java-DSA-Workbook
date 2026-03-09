@@ -8,5 +8,12 @@ public class SlidingWindowApp {
     	int k = 3;
     	System.out.println("01.Find maximum sum of subarray of size K :"+LogicClass.maxSumOfSubArray(arr, k));
 	
+    	
+    	System.out.println("***********************************************");
+    	//02. Find list of -ve elements of subarray of size K
+    	int[] arr2 = {2,-1,5,1,-3,2,7,9,-2,6};
+    	int k2 = 4;
+    	System.out.println("02. Find list of -ve elements of subarray of size K : "+LogicClass.getListOfNegativeSubArray(arr2, k2));
+	
   }
 }
