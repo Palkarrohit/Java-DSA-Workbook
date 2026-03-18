@@ -1,6 +1,7 @@
 package DSA.slidingWindow;
 
 import java.util.ArrayList;
+import java.util.Deque;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Queue;
@@ -70,8 +71,36 @@ public class LogicClass {
 		
 		return result;
 	}
+//====================================================================================================	
 	
-	
+	public static List<Integer> getListOfMaxOfSubaary(int[]inputArray, int k)
+	{
+		Deque<Integer> deque=new LinkedList<>();
+		List<Integer> answerList=new ArrayList<>();
+		
+		for(int i=0;i<inputArray.length;i++)
+		{
+			while(!deque.isEmpty()&& inputArray[deque.peekLast()]<inputArray[i])
+			{
+				deque.pollLast();
+			}
+			deque.addLast(i);
+			
+			if(deque.peekFirst()==i-k)
+			{
+				deque.pollFirst();
+			}
+			
+			if(i>=k-1)
+			{
+				answerList.add(inputArray[deque.peekFirst()]);
+			}
+			
+		}
+		return answerList;
+		
+		
+	}
 	
 	
 	
